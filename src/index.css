@@ -1,13 +1,217 @@
-body {
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background-size: cover;
+  transition: background 0.8s ease;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+  animation: slideDown 1s ease;
+}
+
+.logo {
+  font-size: 45px;
+  font-weight: bold;
+  letter-spacing: 7px;
+  text-shadow: 2px 3px 8px rgba(0,0,0,0.2);
+  font-family: lucida handwriting;
+  color: black;
+}
+
+.tagline {
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-top: 12px;
+}
+
+.main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 500px;
+  padding: 40px 30px;
+  text-align: center;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.20);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  backdrop-filter: blur(12px);
+  transition: transform 0.4s ease,
+              box-shadow 0.4s ease;
+  animation: slideUp 1s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+
+.card-label {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.emoji {
+  font-size: 80px;
+  margin: 25px 0;
+  animation: bounce 3s infinite;
+}
+
+.greet {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.message {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background: rgba(255,255,255,0.6);
+  margin: 25px 0;
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.info-box {
+  flex: 1;
+  padding: 20px 10px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.3s ease;
+}
+
+.info-box:hover {
+  transform: scale(1.05);
+}
+
+.info-label {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.info-value {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn {
+  padding: 15px 28px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #333;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  letter-spacing: 2px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .logo {
+    font-size: 35px;
+  }
+
+  .tagline {
+    font-size: 11px;
+  }
+
+  .card {
+    padding: 30px 18px;
+  }
+
+  .emoji {
+    font-size: 65px;
+  }
+
+  .greet {
+    font-size: 29px;
+  }
+
+  .message {
+    font-size: 14px;
+  }
+
+  .info {
+    flex-direction: column;
+  }
+
 }
