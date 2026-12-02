@@ -7,7 +7,7 @@ let message = "";
 let emoji = "";
 let styling = {};
 
-let cd = new Date(2026, 10, 29, 22, 20);
+let cd = new Date(2026, 10, 29, 8, 20);
 let time = cd.getHours();
 
 if (time >= 5 && time < 12) {
