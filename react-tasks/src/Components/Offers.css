@@ -1,0 +1,56 @@
+.offers {
+  max-width: 1110px;
+  margin: 20px auto 70px;
+  padding: 50px 40px;
+  background: linear-gradient(120deg, #ff5a1f, #ff9a3c);
+  color: var(--white);
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.offer-content h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.offer-content h2 span {
+  background: var(--white);
+  color: var(--brand);
+  padding: 2px 14px;
+  border-radius: 10px;
+}
+
+.offer-content p {
+  margin-bottom: 22px;
+  opacity: 0.95;
+}
+
+.offer-btn {
+  background: var(--ink);
+  color: var(--white);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.offer-emoji {
+  font-size: 4rem;
+}
+
+@media (max-width: 750px) {
+  .offers {
+    flex-direction: column;
+    text-align: center;
+    margin: 20px 16px 50px;
+    padding: 36px 20px;
+  }
+  .offer-content h2 {
+    font-size: 1.5rem;
+  }
+}
